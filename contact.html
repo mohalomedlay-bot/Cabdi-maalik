@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <title>Somtuna - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Nala Soo Xiriir</h1>
+    <p>Somtuna waxay ku faraxsantahay inay kaa maqasho</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="pages2.html">Our Team</a>
+    <a href="registration.html">Registration</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="form-container">
+    <h2>Foomka Xiriirka</h2>
+
+    <form action="#" method="post">
+
+        <!-- Sender Info -->
+        <fieldset>
+            <legend>Macluumaadkaaga</legend>
+
+            <div class="form-group">
+                <label for="con_name">Magacaaga:</label>
+                <input type="text" id="con_name" name="con_name"
+                       placeholder="Magacaaga buuxa" required>
+            </div>
+
+            <div class="form-group">
+                <label for="con_email">Email:</label>
+                <input type="email" id="con_email" name="con_email"
+                       placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="con_phone">Telefoon:</label>
+                <input type="tel" id="con_phone" name="con_phone"
+                       placeholder="+252 63 000 0000">
+            </div>
+
+            <div class="form-group">
+                <label for="con_country">Dalkaaga:</label>
+                <select id="con_country" name="con_country">
+                    <option value="">-- Dooro Dalka --</option>
+                    <option value="somalia">Soomaaliya</option>
+                    <option value="ethiopia">Itoobiya</option>
+                    <option value="kenya">Kenya</option>
+                    <option value="uae">Imaaraadka</option>
+                    <option value="uk">Ingiriiska</option>
+                    <option value="other">Kale</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <!-- Message -->
+        <fieldset>
+            <legend>Farriiinta</legend>
+
+            <div class="form-group">
+                <label for="subject">Mawduuca:</label>
+                <select id="subject" name="subject">
+                    <option value="">-- Dooro Mawduuca --</option>
+                    <option value="order">Dalbasho Alaab</option>
+                    <option value="partnership">Iskaashi Ganacsi</option>
+                    <option value="complaint">Cabashada</option>
+                    <option value="info">Macluumaad</option>
+                    <option value="other">Kale</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="con_message">Farriiintaada:</label>
+                <textarea id="con_message" name="con_message"
+                          placeholder="Farriiintaada halkan ku qor..."
+                          required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Sida Ugu Fiican ee Lagugu Soo Gaadho:</label>
+                <div class="inline-group">
+                    <label>
+                        <input type="radio" name="contact_method" value="email">
+                        Email
+                    </label>
+                    <label>
+                        <input type="radio" name="contact_method" value="phone">
+                        Telefoon
+                    </label>
+                    <label>
+                        <input type="radio" name="contact_method" value="whatsapp">
+                        WhatsApp
+                    </label>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Company Info (readonly display) -->
+        <fieldset>
+            <legend>Cinwaanka Shirkadda</legend>
+            <div class="form-group">
+                <label>Telefoon:</label>
+                <input type="tel" value="+252 2 520 100" readonly
+                       style="background:#e8e8e8;">
+            </div>
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email" value="info@somtuna.com" readonly
+                       style="background:#e8e8e8;">
+            </div>
+            <div class="form-group">
+                <label>Cinwaan:</label>
+                <input type="text" value="Berbera Industrial Zone, Somaliland"
+                       readonly style="background:#e8e8e8;">
+            </div>
+        </fieldset>
+
+        <button type="submit" class="btn-submit">Dir Farriiinta</button>
+
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2026 Somali Tuna Fish Company &mdash; Berbera, Somaliland</p>
+</footer>
+
+</body>
+</html>

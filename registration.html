@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <title>Somtuna - Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Is-diiwaangelinta</h1>
+    <p>Macmiilka cusub — Buuxi foomka hoose</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="pages2.html">Our Team</a>
+    <a href="registration.html">Registration</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="form-container">
+    <h2>Foomka Is-diiwaangelinta</h2>
+
+    <form action="#" method="post">
+
+        <!-- Personal Info -->
+        <fieldset>
+            <legend>Macluumaadka Shakhsiga</legend>
+
+            <div class="form-group">
+                <label for="fullname">Magaca Buuxa:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Magacaaga buuxa" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Taariikhda Dhalashada:</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Jinsiyadda:</label>
+                <div class="inline-group">
+                    <label><input type="radio" name="gender" value="male"> Lab</label>
+                    <label><input type="radio" name="gender" value="female"> Dheddig</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="nationality">Dalkiisa:</label>
+                <select id="nationality" name="nationality">
+                    <option value="">-- Dooro --</option>
+                    <option value="somalia">Soomaaliya</option>
+                    <option value="ethiopia">Itoobiya</option>
+                    <option value="kenya">Kenya</option>
+                    <option value="djibouti">Jabuuti</option>
+                    <option value="other">Kale</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <!-- Contact Info -->
+        <fieldset>
+            <legend>Macluumaadka Xiriirka</legend>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Telefoon:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="+252 63 000 0000">
+            </div>
+
+            <div class="form-group">
+                <label for="address">Cinwaanka:</label>
+                <input type="text" id="address" name="address"
+                       placeholder="Magaalada, Xaafadda">
+            </div>
+        </fieldset>
+
+        <!-- Account Info -->
+        <fieldset>
+            <legend>Macluumaadka Akoonka</legend>
+
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username"
+                       placeholder="username_kaaga" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Ugu yaraan 8 xaraf" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm_pass">Xaqiiji Password:</label>
+                <input type="password" id="confirm_pass" name="confirm_pass"
+                       placeholder="Ku celi password-kaaga" required>
+            </div>
+        </fieldset>
+
+        <!-- Preferences -->
+        <fieldset>
+            <legend>Doorashooyinka</legend>
+
+            <div class="form-group">
+                <label>Alaabta Aad Xiiseynayso:</label>
+                <div class="inline-group">
+                    <label>
+                        <input type="checkbox" name="product" value="canned">
+                        Tuna Qasacadaysan
+                    </label>
+                    <label>
+                        <input type="checkbox" name="product" value="fresh">
+                        Kalluun Cusub
+                    </label>
+                    <label>
+                        <input type="checkbox" name="product" value="oil">
+                        Fish Oil
+                    </label>
+                    <label>
+                        <input type="checkbox" name="product" value="meal">
+                        Fish Meal
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="quantity">Tirada La Doonayo (KG bishiiba):</label>
+                <input type="number" id="quantity" name="quantity"
+                       min="10" max="10000" placeholder="Tusaale: 500">
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Xusuus-qor / Faahfaahin dheeraad ah:</label>
+                <textarea id="notes" name="notes"
+                          placeholder="Wax dheeraad ah oo aad noogu sheegtid..."></textarea>
+            </div>
+        </fieldset>
+
+        <!-- Terms -->
+        <fieldset>
+            <legend>Ogolaanshaha</legend>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="terms" required>
+                    Waxaan aqbalay xeerarka iyo shuruudaha Somtuna
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="newsletter">
+                    Waxaan raban inaan helo wararkii cusub ee shirkadda (Newsletter)
+                </label>
+            </div>
+        </fieldset>
+
+        <button type="submit" class="btn-submit">Diiwaan-geli Hadda</button>
+
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2026 Somali Tuna Fish Company &mdash; Berbera, Somaliland</p>
+</footer>
+
+</body>
+</html>

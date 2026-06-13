@@ -1,0 +1,223 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: #003366;
+    padding: 12px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover {
+    color: #f0a500;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #001f4d;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1em;
+    color: #cce0ff;
+}
+
+/* ===== 2-COLUMN LAYOUT (index.html) ===== */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 30px 40px;
+}
+
+.left, .right {
+    width: 50%;
+    background: #f4f8ff;
+    padding: 25px;
+    line-height: 1.9;
+    text-align: justify;
+    border-top: 4px solid #003366;
+}
+
+.left h2, .right h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+/* ===== TEAM PAGE ===== */
+.team-section {
+    padding: 30px 40px;
+}
+
+.team-section h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 25px;
+    font-size: 1.6em;
+}
+
+.person-card {
+    overflow: hidden;
+    background: #f4f8ff;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-left: 5px solid #003366;
+}
+
+.person-card img {
+    float: left;
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 50%;
+    border: 3px solid #003366;
+}
+
+.person-card h3 {
+    color: #003366;
+    margin-bottom: 6px;
+    font-size: 1.1em;
+}
+
+.person-card p {
+    line-height: 1.8;
+    font-size: 0.95em;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ===== FORMS (registration & contact) ===== */
+.form-container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    background: #f4f8ff;
+    border-top: 4px solid #003366;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #003366;
+    border-radius: 6px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #003366;
+    font-weight: bold;
+    padding: 0 8px;
+    font-size: 1em;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #222;
+    font-size: 0.95em;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="number"],
+.form-group input[type="date"],
+.form-group input[type="password"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #aac;
+    border-radius: 4px;
+    font-size: 0.95em;
+    background: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.inline-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.inline-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #003366;
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background: #f0a500;
+    color: #001f4d;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #001f4d;
+    color: #cce0ff;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9em;
+    margin-top: 30px;
+}
